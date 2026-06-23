@@ -279,9 +279,9 @@
                 </div>
             </div>
 
-            <!-- 2. Minyak Goreng -->
+            <!-- 2. Minyak Kita -->
             <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=400&q=80" alt="Minyak Goreng" class="product-image">
+                <img src="https://www.indotrading.com/jayautamasantikah/minyak-goreng-minyak-kita-1-liter-per-karton-isi-12-pcs-p1144422.aspx" alt="Minyak Goreng" class="product-image">
                 <div class="product-info">
                     <h3>2. Minyak Goreng</h3>
                     <p>Selalu dicari. Tersedia berbagai merek seperti Bimoli, Filma, SunCo, dll dalam berbagai ukuran.</p>
